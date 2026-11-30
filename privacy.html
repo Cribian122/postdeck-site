@@ -11,37 +11,83 @@
 <main>
   <p><a href="index.html">PostDeck</a></p>
   <h1>Privacy policy</h1>
-  <p class="lead">Last update: November 10, 2026</p>
+  <p class="lead">Effective date: November 29, 2026</p>
+  <p>PostDeck is a Windows app that makes, schedules and posts short videos. Cribian makes PostDeck. This policy tells you which data PostDeck uses, where the data goes, and how you delete it.</p>
 
   <h2>Summary</h2>
-  <p>PostDeck is a desktop app. It keeps all data on your own computer. It does not send your data to us or to any other company, except to the social networks that you tell it to post to.</p>
-
-  <h2>Data that PostDeck uses</h2>
   <ul>
-    <li><strong>Login tokens</strong> for YouTube, TikTok, Instagram, Facebook and Bluesky. PostDeck gets them when you click Connect. It stores them on your computer, encrypted by Windows.</li>
-    <li><strong>Account names</strong>, for example your channel name, to show which account is connected.</li>
-    <li><strong>Your videos, titles and captions</strong>, which PostDeck uploads only when you post or schedule them.</li>
+    <li>PostDeck has no server and no user accounts. Cribian does not get your videos, posts, keys or account logins.</li>
+    <li>PostDeck collects no analytics and no usage data.</li>
+    <li>PostDeck sends data only to the services that you set up, and only for a task that you start or schedule.</li>
+    <li>Cribian gets data from you only when you send a problem report.</li>
   </ul>
 
-  <h2>How PostDeck uses the data</h2>
-  <p>PostDeck uses this data only to upload your videos and posts to the accounts that you connected. It does not sell, share or analyze your data. It has no advertising and no tracking.</p>
+  <h2>Data on your computer</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Data</th><th>Where PostDeck keeps it</th></tr></thead>
+    <tbody>
+      <tr><td>Posts, drafts, the schedule, the video library and the settings</td><td>The PostDeck app storage in <code>%APPDATA%\PostDeck</code></td></tr>
+      <tr><td>The API keys on the Studio page (Gemini, Claude, OpenAI or your own server)</td><td><code>%APPDATA%\PostDeck\poster-vault.bin</code>, encrypted with your Windows login</td></tr>
+      <tr><td>Account logins for YouTube, TikTok, Facebook, Instagram and Bluesky</td><td><code>%APPDATA%\PostDeck\poster-vault.bin</code>, encrypted with your Windows login</td></tr>
+      <tr><td>The text and the time of the Twitch and Kick chat messages while OBS streams or records</td><td><code>%APPDATA%\PostDeck\chat</code></td></tr>
+      <tr><td>Studio, its packages, the clip jobs and the finished clips</td><td><code>%LOCALAPPDATA%\PostDeck\Studio</code></td></tr>
+      <tr><td>OBS recordings</td><td>The folder that OBS records to. Studio reads the files there and does not copy them.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>PostDeck saves the text and the time of each message in the public chat of your channel on your computer. It does not save user names. To stop it, turn off <strong>Save chat to this PC</strong> in <strong>Settings</strong> → <strong>Your data</strong>.</p>
 
-  <h2>Google and YouTube</h2>
-  <p>PostDeck uses YouTube API Services. When you connect YouTube, PostDeck asks for permission to upload videos and to read your channel name. By using PostDeck with YouTube, you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's use of your data follows the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-  <p>PostDeck's use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  <h2>Data that leaves your computer</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Service</th><th>What PostDeck sends</th><th>When</th></tr></thead>
+    <tbody>
+      <tr><td>YouTube (Google)</td><td>The video, the title, the description and the tags, with your login. PostDeck also reads the statistics of your videos.</td><td>When a post goes out, when you upload a VOD, and on the Analytics page</td></tr>
+      <tr><td>TikTok</td><td>The video and the post text, with your login. PostDeck also reads the statistics of your videos.</td><td>When a post goes out, and on the Analytics page</td></tr>
+      <tr><td>Facebook and Instagram (Meta)</td><td>The video and the post text, with your login. PostDeck also reads the statistics of your posts.</td><td>When a post goes out, and on the Analytics page</td></tr>
+      <tr><td>Bluesky</td><td>The video and the post text, with your handle and app password</td><td>When a post goes out, and on the Analytics page</td></tr>
+      <tr><td>A posting service, for example Upload-Post</td><td>The video and the post text, with your key for that service</td><td>Only when you set a posting service in <strong>Settings</strong> → <strong>Advanced</strong></td></tr>
+      <tr><td>Twitch and Kick</td><td>Your channel name</td><td>While the live clipper or the chat log reads your public chat</td></tr>
+      <tr><td>The AI model from the Studio page: Google Gemini, Anthropic Claude, OpenAI, or your own server</td><td>The transcript of the video, the word times and the stream title. Gemini also gets still frames, short copies of clips and, for a video without speech, the video file.</td><td>When Studio makes or edits clips</td></tr>
+      <tr><td>The AI service of a key on the Studio page: Google Gemini, Anthropic, OpenAI, or your own server</td><td>The key, in one request that lists the AI models of the service</td><td>When you click <strong>Test key</strong> next to that key</td></tr>
+      <tr><td>GitHub</td><td>A request for the newest PostDeck version. When there is a newer version, PostDeck downloads it.</td><td>When PostDeck starts, after <strong>Delete workspace</strong>, and when you click <strong>Check for updates</strong></td></tr>
+      <tr><td>GitHub, the Python Package Index, PyTorch, Hugging Face and Meta</td><td>Requests to download the programs and the AI model files</td><td>During <strong>Set up Studio</strong>, the first time Studio uses an AI model file, and in the background after Studio starts, for the large-v3-turbo speech-to-text model</td></tr>
+      <tr><td>Web3Forms</td><td>The text of your report, the app details if you keep them, and your email if you type it</td><td>Only when you click <strong>Send report</strong></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Each service gets your IP address with each request. Each service uses the data under its own privacy policy.</p>
+  <p>With a free Gemini key, Google can use the data to improve its products, and people at Google can read it. See <a href="https://ai.google.dev/gemini-api/terms">https://ai.google.dev/gemini-api/terms</a>.</p>
+  <p>The setup guide in PostDeck lists each Studio step and the data that it sends to the AI model. See <strong>Setup guide</strong> → <strong>Advanced</strong>.</p>
 
-  <h2>Other networks</h2>
-  <p>When you post to TikTok, Instagram, Facebook or Bluesky, those companies receive the video and text under their own privacy policies.</p>
-
-  <h2>How to remove your data</h2>
+  <h2>YouTube and Google</h2>
   <ul>
-    <li>In PostDeck, open <strong>Profiles &amp; accounts</strong> and click <strong>Disconnect</strong> to delete a login token.</li>
-    <li>To remove PostDeck's access to your Google account, open <a href="https://myaccount.google.com/permissions">Google Account permissions</a> and remove PostDeck.</li>
-    <li>To delete everything, uninstall PostDeck and delete the folder <code>%APPDATA%\postdeck</code>.</li>
+    <li>PostDeck uses the YouTube API Services. When you connect YouTube, you agree to the YouTube Terms of Service: <a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a></li>
+    <li>Google uses data under the Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+    <li>PostDeck uses the data from Google APIs in compliance with the Google API Services User Data Policy, including the Limited Use requirements: <a href="https://developers.google.com/terms/api-services-user-data-policy">https://developers.google.com/terms/api-services-user-data-policy</a></li>
+    <li>PostDeck keeps your Google login only on your computer. It does not share your Google data with Cribian or with other services.</li>
+    <li>To remove the access of PostDeck to your Google account, open <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.</li>
   </ul>
 
-  <h2>Changes</h2>
-  <p>If this policy changes, this page shows the new date at the top.</p>
+  <h2>Delete your data</h2>
+  <ol>
+    <li>To delete the posts, the library, the settings, the AI keys and the chat logs, open <strong>Settings</strong> → <strong>Your data</strong> and click <strong>Delete workspace</strong>.</li>
+    <li>To remove an account login, click <strong>Disconnect</strong> on its card in <strong>Accounts</strong>.</li>
+    <li>To remove Studio, delete the folder <code>%LOCALAPPDATA%\PostDeck\Studio</code>.</li>
+    <li>To remove all data, uninstall PostDeck. Then delete <code>%APPDATA%\PostDeck</code> and <code>%LOCALAPPDATA%\PostDeck</code>.</li>
+    <li>To remove the access of PostDeck at a network, use the app permissions in the security settings of that network.</li>
+  </ol>
+  <p>Cribian keeps problem reports in an email inbox. To delete a report that you sent, send a report that asks for it.</p>
+
+  <h2>Children</h2>
+  <p>PostDeck is not for children under 13.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>When this policy changes, the effective date changes. The What's new window in PostDeck tells you about the change.</p>
+
+  <h2>Contact</h2>
+  <p>In PostDeck, open <strong>Report a problem</strong>.</p>
 </main>
 </body>
 </html>

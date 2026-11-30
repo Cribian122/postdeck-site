@@ -26,6 +26,11 @@ a { color: var(--brand); text-underline-offset: 3px; }
 a:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 3px; }
 code { background: #eef2ff; padding: 1px 6px; border-radius: 4px; }
 .links { margin-top: 40px; }
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; }
+main code, main a { overflow-wrap: anywhere; }
 
 /* Home page */
 .home main { max-width: 1080px; padding-top: 32px; }
