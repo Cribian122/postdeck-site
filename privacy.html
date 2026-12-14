@@ -11,7 +11,7 @@
 <main>
   <p><a href="index.html">PostDeck</a></p>
   <h1>Privacy policy</h1>
-  <p class="lead">Effective date: December 12, 2026</p>
+  <p class="lead">Effective date: December 14, 2026</p>
   <p>PostDeck is a Windows app that makes, schedules and posts short videos. Cribian makes PostDeck. This policy tells you which data PostDeck uses, where the data goes, and how you delete it.</p>
 
   <h2>Summary</h2>
@@ -33,9 +33,11 @@
       <tr><td>The text and the time of the Twitch and Kick chat messages while OBS streams or records</td><td><code>%APPDATA%\PostDeck\chat</code></td></tr>
       <tr><td>Studio, its packages, the clip jobs and the finished clips</td><td><code>%LOCALAPPDATA%\PostDeck\Studio</code></td></tr>
       <tr><td>OBS recordings</td><td>The folder that OBS records to. Studio reads the files there and does not copy them.</td></tr>
+      <tr><td>Recordings without the silent parts</td><td><code>&lt;recording&gt;-tight.mp4</code> in the folder of the recording. PostDeck makes these files only when <strong>Cut silence first</strong> is on in <strong>Live</strong> → <strong>Recordings</strong>. If PostDeck stops during a cut, a <code>&lt;recording&gt;-tight.partial.mp4</code> file can stay in that folder.</td></tr>
     </tbody>
   </table>
   </div>
+  <p>When Windows cannot encrypt data on your computer, PostDeck keeps the account logins in <code>poster-vault.bin</code> without encryption. It keeps the AI keys in the app storage, also without encryption.</p>
   <p>PostDeck saves the text and the time of each message in the public chat of your channel on your computer. It does not save user names. To stop it, turn off <strong>Save chat to this PC</strong> in <strong>Settings</strong> → <strong>Your data</strong>.</p>
 
   <h2>Data that leaves your computer</h2>
@@ -43,7 +45,7 @@
   <table>
     <thead><tr><th>Service</th><th>What PostDeck sends</th><th>When</th></tr></thead>
     <tbody>
-      <tr><td>YouTube (Google)</td><td>The video, the title, the description and the tags, with your login. PostDeck also reads the statistics of your videos.</td><td>When a post goes out, when you upload a VOD, and on the Analytics page</td></tr>
+      <tr><td>YouTube (Google)</td><td>The video, the title and the description, with your login. PostDeck also reads the statistics of your videos.</td><td>When a post goes out, when you upload a VOD, and on the Analytics page</td></tr>
       <tr><td>TikTok</td><td>The video and the post text, with your login. PostDeck also reads the statistics of your videos.</td><td>When a post goes out, and on the Analytics page</td></tr>
       <tr><td>Facebook and Instagram (Meta)</td><td>The video and the post text, with your login. PostDeck also reads the statistics of your posts.</td><td>When a post goes out, and on the Analytics page</td></tr>
       <tr><td>Bluesky</td><td>The video and the post text, with your handle and app password</td><td>When a post goes out, and on the Analytics page</td></tr>
@@ -75,7 +77,7 @@
     <li>To delete the posts, the library, the settings, the AI keys and the chat logs, open <strong>Settings</strong> → <strong>Your data</strong> and click <strong>Delete workspace</strong>.</li>
     <li>To remove an account login, click <strong>Disconnect</strong> on its card in <strong>Settings</strong> → <strong>Accounts</strong>.</li>
     <li>To remove Studio, delete the folder <code>%LOCALAPPDATA%\PostDeck\Studio</code>.</li>
-    <li>To remove all data, uninstall PostDeck. Then delete <code>%APPDATA%\PostDeck</code> and <code>%LOCALAPPDATA%\PostDeck</code>.</li>
+    <li>To remove all data, uninstall PostDeck. Then delete <code>%APPDATA%\PostDeck</code>, <code>%LOCALAPPDATA%\PostDeck</code> and the <code>&lt;recording&gt;-tight.mp4</code> and <code>&lt;recording&gt;-tight.partial.mp4</code> files next to your OBS recordings.</li>
     <li>To remove the access of PostDeck at a network, use the app permissions in the security settings of that network.</li>
   </ol>
   <p>Cribian keeps problem reports in an email inbox. To delete a report that you sent, send a report that asks for it.</p>
